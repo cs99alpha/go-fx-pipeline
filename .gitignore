@@ -1,0 +1,5 @@
+# Real datasets and generated output stay local
+data/
+audit_log.csv
+*.exe
+.vs/

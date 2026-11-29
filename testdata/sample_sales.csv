@@ -1,0 +1,6 @@
+Scenario,Market,FromCurrency,Net Sales Local,Calendar Date,Product
+Actuals,Germany,EUR,6005,1-Jul-25,ProductA
+Actuals,Germany,EUR,11087,15-Aug-25,ProductA
+Actuals,Japan,JPY,950000,3-Jan-26,ProductB
+Budget,United Kingdom,GBP,4200.5,1-Oct-25,ProductB
+Sep Fcst,Germany,EUR,7300,1-Feb-26,ProductC
